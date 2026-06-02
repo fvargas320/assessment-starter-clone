@@ -5,6 +5,7 @@ import {
   selectSidebarCollapsed,
   toggleSidebar,
 } from "@/redux/features/sidebar";
+import Notifications from "@/components/notifications";
 import styles from "./header.module.scss";
 
 export default function Header() {
@@ -27,7 +28,7 @@ export default function Header() {
         <span className={styles["logo"]}>Anivive</span>
       </div>
       <nav aria-label="Header actions" className={styles["header-actions"]}>
-        {/* Notifications go here */}
+        <Notifications />
       </nav>
     </header>
   );

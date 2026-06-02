@@ -19,9 +19,7 @@ export default function Sidebar() {
   return (
     <aside
       aria-label="Main navigation"
-      className={cn(styles["sidebar"], {
-        [styles["sidebar--collapsed"]]: collapsed,
-      })}
+      className={cn(styles["sidebar"], collapsed && styles["sidebar--collapsed"])}
     >
       <nav className={styles["sidebar-nav"]}>
         {NAV_ITEMS.map(({ href, label }) => (
